@@ -125,7 +125,7 @@
 <div class="header">
     <h1>🔒 Política de Privacidade</h1>
     <p>Sentinel — Orquestrador de Segurança de Aplicações</p>
-    <span class="last-updated">Última atualização: Setembro de 2026</span>
+    <span class="last-updated">Última atualização: Dezembro de 2026</span>
 </div>
 
 <div class="container">
@@ -160,6 +160,14 @@
         <li><strong>Dados de crash/erro</strong> — para melhoria da estabilidade do app</li>
     </ul>
 
+    <h3>2.3 Dados de auditoria de segurança</h3>
+    <p>
+        Quando você executa uma auditoria (scan), o Sentinel coleta e armazena os dados técnicos do alvo
+        informado por você — hosts, portas, serviços, rotas da aplicação e evidências de vulnerabilidades
+        encontradas (incluindo, quando aplicável, resultado de módulos de exploração do Metasploit) — para
+        gerar o relatório associado à sua conta.
+    </p>
+
     <div class="highlight-box">
         <strong>Importante:</strong> Não coletamos dados sensíveis como senhas, informações financeiras,
         localização precisa, contatos ou mensagens do seu dispositivo.
@@ -187,6 +195,12 @@
         </li>
         <li><strong>Google Sign-In</strong> — para autenticação via conta Google.
             <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>
+        </li>
+        <li><strong>Anthropic (Claude)</strong> — para classificação automática dos achados de segurança e
+            geração de texto de mitigação nos relatórios. Antes de qualquer chamada a esse serviço, os dados
+            técnicos do alvo (hosts, domínios, e-mails, credenciais) passam por um processo de anonimização:
+            apenas valores tokenizados são enviados, nunca o mapa real do ambiente auditado.
+            <a href="https://www.anthropic.com/legal/privacy" target="_blank">Política de Privacidade da Anthropic</a>
         </li>
     </ul>
 
@@ -237,7 +251,7 @@
     <div class="highlight-box">
         <p><strong>E-mail:</strong> <a href="mailto:contato@sentinel-app.com">contato@sentinel-app.com</a></p>
         <p><strong>Projeto:</strong> Sentinel — Projeto Integrador IV — UniCEUB</p>
-        <p style="margin-bottom: 0;"><strong>Equipe:</strong> Eduardo Conti, Eduardo Eurico, Izabelle Nabarrete, Roger Arraz, Yago</p>
+        <p style="margin-bottom: 0;"><strong>Equipe:</strong> Eduardo Conti, Eduardo Eurico, Izabelle Nabarrete, Roger Arraz, Yago Pio</p>
     </div>
 
 </div>
